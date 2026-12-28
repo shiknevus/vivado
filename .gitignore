@@ -1,5 +1,6 @@
 # Shared ModelSim compiled libraries (not Y044/rtl/lib).
 /lib/
+/doc/棱镜/
 
 # Local archives and tool output
 *.zip
