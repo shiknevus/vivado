@@ -1,0 +1,4 @@
+# Preserve mixed-encoding source files and Vivado line endings.
+* -text
+*.bat text eol=crlf
+*.md text eol=lf
