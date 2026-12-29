@@ -1,11 +1,30 @@
-# Shared ModelSim compiled libraries (not Y044/rtl/lib).
-/lib/
-/doc/棱镜/
-
-# Local archives and tool output
-*.zip
-*.log
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
 *.jou
 *.str
-.Xil/
+*.wdb
+*.wlf
+*.dcp
+*.bit
+*.hdf
+*.elf
+*.backup.log
+*.vcd
+__pycache__/
+build/
+dist/
+_work/
+hw/
+reports/*
+!reports/eplan_check.txt
+
+# Local files previously excluded at the repository root
+*.zip
+*.log
 ~$*
