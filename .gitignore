@@ -1,11 +1,53 @@
-# Shared ModelSim compiled libraries (not Y044/rtl/lib).
-/lib/
-/doc/棱镜/
-
-# Local archives and tool output
-*.zip
+# Pre-migration files and Vivado outputs
+.local/
+.Xil/
 *.log
 *.jou
 *.str
-.Xil/
+*.zip
+*.bxml
+*.bin
+*.prm
+*.veo
+*.vho
+*_stub.v
+*_stub.vhdl
+*netlist.v
+*netlist.vhdl
+*.dcp
+*.bit
+*.ltx
+*.pb
+*.wdb
+*.rpt
+*.rpx
+
+# Keep IP customizations and the block design. Exclude generated products.
+/ip/**
+!/ip/**/
+!/ip/*/*.xci
+!/ip/system/system.bd
+
+# Local HDL for the four custom IPs and their two subcores.
+!/ip/ads7946_0/imports/ads7946/*.sv
+!/ip/ads7946_0/ip/cdc_fifo/cdc_fifo.xci
+!/ip/pwm_ctrl_1/pwm_ctrl.sv
+!/ip/sync_mode_0_1/new/sync_mode.sv
+!/ip/sync_mode_0_1/ip/mult_trig/mult_trig.xci
+!/ip/system/ipshared/4181/hdl/Zlink_128_v1_0*.v
+
+# Links created by tool/mklinks.bat and Vivado workspace data
+/syn/src/
+*.runs/
+*.cache/
+*.ip_user_files/
+*.hw/
+*.sdk/
+*.srcs/
+*.gen/
+/syn/**/*.sim/**
+!/syn/**/*.sim/**/
+!/syn/**/*.sim/**/wave.do
+
+# Local files previously excluded at the repository root
 ~$*

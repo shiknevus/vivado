@@ -1,6 +1,0 @@
-Input PDF SHA256 = a3def69c0a2604218816adf86109be7ced8b953d4f06bb2c1db7565a2f4d85e2
-A4 AP3..6 (965) pages 14..17, A5 AP3..6 (964) pages 32..35
-200V: #1 #84 #85 #168
-500V: #2 #83 #86 #167
-1000V: remaining 160 (nominal value from specification)
-PASS EPLAN 168 paired positions and 16 paired spares. Package pins outside scope.
