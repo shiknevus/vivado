@@ -1,3 +1,7 @@
+# Each project has its own Git worktree.
+/Y006/
+/Y044/
+
 # Shared ModelSim compiled libraries (not Y044/rtl/lib).
 /lib/
 /doc/棱镜/
